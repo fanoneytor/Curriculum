@@ -1,0 +1,32 @@
+---
+description: El agente no ejecuta commit, push ni merge; solo los sugiere
+alwaysApply: true
+---
+
+# Flujo de Git
+
+El usuario ejecuta personalmente las operaciones que modifican el historial o el remoto.
+
+## Prohibido ejecutar
+
+- `git commit` (incluye `--amend`)
+- `git push` (incluye `--force`)
+- `git merge`, `git rebase`, `git cherry-pick`, `git reset --hard`
+- Crear o fusionar pull requests
+
+## Permitido
+
+- Comandos de solo lectura: `git status`, `git diff`, `git log`, `git branch`, `git remote -v`
+- Editar archivos del proyecto
+
+## Al terminar cambios
+
+Sugerir los comandos listos para copiar, con un mensaje de commit que siga el estilo del repo (`FEAT/Descripción dd/mm/aaaa`):
+
+```powershell
+git add index.html style.css
+git commit -m "FEAT/Actualización 12/11/2026: descripción breve"
+git push origin main
+```
+
+Indicar qué archivos se incluyen y cuáles se dejan fuera a propósito (por ejemplo `harvard/`).

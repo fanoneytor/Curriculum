@@ -1,0 +1,20 @@
+---
+description: Coherencia y veracidad del contenido de la hoja de vida en todas sus versiones
+alwaysApply: true
+---
+
+# Contenido de la hoja de vida
+
+- Responder siempre en español.
+- Existen dos versiones que deben mantenerse sincronizadas: el CV web (`index.html`) y el CV Harvard (`harvard/cv-harvard.html` + PDF). Si cambia un dato (fechas, cargos, empresas, habilidades), actualizar ambas o avisar cuál quedó pendiente.
+- No inventar cifras, métricas, tecnologías ni fechas. Si un dato es supuesto, señalarlo explícitamente al usuario para que lo valide.
+- Redactar la experiencia como logros con verbos de acción (Desarrollé, Implementé, Optimicé), no como funciones genéricas.
+
+## Datos de referencia
+
+| Empresa | Cargo | Fechas |
+|---|---|---|
+| SENA (Betowa, Go) | Desarrollador Backend (Contratista) | Mar 2026 – Presente (contrato hasta 31 dic 2026) |
+| Sunbelt (Tucan Colombia + app de salud) | Desarrollador Full Stack | Jun 2024 – Oct 2026 |
+| Audifarma S.A. | Ingeniero de Desarrollo de Software | May 2022 – Abr 2024 |
+| URtrading | Desarrollador de Software | 2021 – 2022 |

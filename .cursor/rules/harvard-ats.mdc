@@ -1,0 +1,21 @@
+---
+description: Formato Harvard compatible con ATS para el CV en harvard/
+globs: harvard/**
+alwaysApply: false
+---
+
+# CV Harvard / ATS
+
+- Una sola columna, sin tablas, imágenes, íconos, foto ni barras de porcentaje.
+- Encabezados estándar: Perfil Profesional, Experiencia Profesional, Educación, Habilidades Técnicas, Idiomas.
+- Orden cronológico inverso; fechas en formato `Mes Año – Mes Año` alineadas a la derecha.
+- Enlaces escritos como texto completo (`linkedin.com/in/...`, `github.com/...`).
+- Debe caber en **una página carta**. Tras cada cambio, regenerar el PDF y verificar el número de páginas:
+
+```powershell
+$edge = "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
+$html = (Resolve-Path .\harvard\cv-harvard.html).Path
+& $edge --headless --disable-gpu --no-pdf-header-footer --print-to-pdf="$PWD\harvard\Stefano_Arias_Machado_CV.pdf" "file:///$($html -replace '\\','/')"
+```
+
+- Si se pasa de una página, condensar viñetas antes que reducir la fuente por debajo de 10pt.

@@ -1,0 +1,23 @@
+---
+description: Convenciones del CV web bilingüe (ESP/ENG)
+globs: index.html,script.js,style.css
+alwaysApply: false
+---
+
+# CV web bilingüe
+
+`script.js` alterna idioma reemplazando `innerText` con `data-es` / `data-en`. Por eso:
+
+- Todo texto visible traducible lleva `class="translate"`, `data-es`, `data-en` y el texto inicial en inglés (idioma por defecto).
+- No usar HTML interno (`<strong>`, `<a>`) dentro de elementos `.translate`; se perdería al cambiar de idioma.
+- Nombres propios y tecnologías (Go, Java, Sunbelt, SENA) no necesitan traducción.
+
+```html
+<!-- ✅ BIEN -->
+<li class="translate"
+    data-es="Desarrollé servicios backend en Go."
+    data-en="Built backend services in Go.">Built backend services in Go.</li>
+
+<!-- ❌ MAL: falta data-en y usa HTML interno -->
+<li class="translate" data-es="Desarrollé <strong>APIs</strong>">...</li>
+```
