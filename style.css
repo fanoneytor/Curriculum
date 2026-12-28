@@ -198,30 +198,17 @@ p{
     color: #333;
     margin-bottom: 4px;
 }
-.skills .box{
-    position: relative;
-    width: 100%;
-    display: grid;
-    grid-template-columns: 150px 1fr;
-    justify-content: center;
-    align-items: center;
+.skills .skill-group{
+    margin: 14px 0;
 }
-.skills .box h4{
-    color: #848c99;
-    font-weight: 500;
+.skills .skill-group h4{
+    color: #2a7da2;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 4px;
 }
-.skills .box .percent{
-    position: relative;
-    width: 100%;
-    height: 10px;
-    background: #f0f0f0;
-}
-.skills .box .percent div{
-    position: absolute;
-    top: 0;
-    left: 0;
-    height: 10px;
-    background: #03a9f4;
+.skills .skill-group p{
+    color: #333;
 }
 
 @media (max-width: 1000px) {
@@ -238,8 +225,8 @@ p{
     .about .box .year_company{
         margin-bottom: 5px;
     }    
-    .skills .box{
-        grid-template-columns: repeat(1, 1fr);
+    .skills .skill-group{
+        margin: 12px 0;
     }
 }
 

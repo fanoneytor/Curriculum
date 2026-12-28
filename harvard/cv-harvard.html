@@ -1,265 +1,134 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Stefano Arias Machado - Hoja de Vida</title>
-    <style>
-        @page {
-            size: Letter;
-            margin: 0.35in 0.55in;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: "Times New Roman", Times, serif;
-            font-size: 10pt;
-            line-height: 1.15;
-            color: #000;
-            background: #fff;
-        }
-
-        .page {
-            max-width: 8.5in;
-            margin: 0 auto;
-        }
-
-        @media screen {
-            body {
-                background: #e5e5e5;
-            }
-
-            .page {
-                background: #fff;
-                padding: 0.5in 0.6in;
-                margin: 20px auto;
-                box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
-            }
-        }
-
-        header {
-            text-align: center;
-            margin-bottom: 8px;
-        }
-
-        h1 {
-            font-size: 18pt;
-            font-weight: bold;
-            letter-spacing: 0.5px;
-        }
-
-        .headline {
-            font-size: 11pt;
-            margin-top: 2px;
-        }
-
-        .contact {
-            margin-top: 3px;
-            font-size: 10pt;
-        }
-
-        a {
-            color: #000;
-            text-decoration: none;
-        }
-
-        h2 {
-            font-size: 11pt;
-            font-weight: bold;
-            text-transform: uppercase;
-            border-bottom: 1px solid #000;
-            margin: 8px 0 4px;
-            padding-bottom: 1px;
-        }
-
-        p {
-            text-align: justify;
-        }
-
-        .entry {
-            margin-bottom: 5px;
-        }
-
-        .row {
-            display: flex;
-            justify-content: space-between;
-            gap: 12px;
-        }
-
-        .org {
-            font-weight: bold;
-        }
-
-        .role {
-            font-style: italic;
-        }
-
-        ul {
-            margin: 2px 0 0 18px;
-        }
-
-        li {
-            margin-bottom: 1px;
-            text-align: justify;
-        }
-
-        .skills li {
-            list-style: none;
-            margin-left: -18px;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stefano Arias Machado - Hoja de Vida</title>
+<style>
+  @page { size: letter; margin: 12mm 14mm 11mm 14mm; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 10.2pt;
+    line-height: 1.16;
+    color: #000;
+  }
+  header { text-align: center; margin-bottom: 4px; }
+  h1 {
+    font-size: 18pt;
+    letter-spacing: 1.2px;
+    margin: 0 0 2px 0;
+    font-weight: bold;
+  }
+  .headline { font-size: 11pt; margin: 0 0 2px 0; }
+  .contact { font-size: 10.2pt; margin: 0; line-height: 1.3; }
+  a { color: #000; text-decoration: none; }
+  h2 {
+    font-size: 11pt;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    margin: 4px 0 1px 0;
+    padding-bottom: 1px;
+    border-bottom: 1.2px solid #000;
+    font-weight: bold;
+  }
+  p { margin: 0; text-align: justify; }
+  .job { margin-top: 3px; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; }
+  .company { font-weight: bold; font-size: 10.7pt; }
+  .place { font-size: 10.2pt; }
+  .role { font-style: italic; }
+  ul { margin: 1px 0 0 0; padding-left: 17px; }
+  li { margin: 0 0 1px 0; text-align: justify; padding-left: 2px; }
+  .edu { margin-top: 1px; }
+  .lang { break-inside: avoid; page-break-inside: avoid; }
+  .skills p { margin: 0 0 1px 0; text-align: left; }
+  .skills b, .edu b, li b { font-weight: bold; }
+  @media screen {
+    body { background: #e5e5e5; }
+    .page {
+      max-width: 8.5in;
+      background: #fff;
+      padding: 0.5in 0.6in;
+      margin: 20px auto;
+      box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+    }
+  }
+</style>
 </head>
-
 <body>
-    <div class="page">
-        <header>
-            <h1>STEFANO ARIAS MACHADO</h1>
-            <div class="headline">Ingeniero de Sistemas y Computación | Desarrollador Backend (Go, Java) y Full Stack</div>
-            <div class="contact">
-                Pereira, Risaralda, Colombia | +57 323 223 0537 |
-                <a href="mailto:stefano9405@hotmail.com">stefano9405@hotmail.com</a>
-            </div>
-            <div class="contact">
-                <a href="https://www.linkedin.com/in/stefano-arias-machado-b7b88b126/">linkedin.com/in/stefano-arias-machado-b7b88b126</a> |
-                <a href="https://github.com/fanoneytor">github.com/fanoneytor</a>
-            </div>
-        </header>
+<div class="page">
+<header>
+  <h1>STEFANO ARIAS MACHADO</h1>
+  <p class="headline">Ingeniero de Sistemas y Computación | Desarrollador Full Stack y Backend (Java, Spring Boot, Go)</p>
+  <p class="contact">Pereira, Risaralda, Colombia | +57 323 223 0537 | <a href="mailto:stefano9405@hotmail.com">stefano9405@hotmail.com</a></p>
+  <p class="contact"><a href="https://www.linkedin.com/in/stefano-arias-machado-b7b88b126/">linkedin.com/in/stefano-arias-machado-b7b88b126</a> | <a href="https://github.com/fanoneytor">github.com/fanoneytor</a></p>
+</header>
 
-        <section>
-            <h2>Perfil Profesional</h2>
-            <p>
-                Ingeniero de Sistemas y Computación con más de 5 años de experiencia construyendo software de alto impacto
-                para los sectores de salud, transporte, educación y trading. Especializado en desarrollo backend con
-                <strong>Go</strong>, <strong>Java</strong> y <strong>Spring Boot</strong>, diseño de APIs REST y bases de
-                datos relacionales (PostgreSQL, MySQL, Oracle PL/SQL), con experiencia full stack en Angular y React.
-                Actualmente aporto al desarrollo backend en Go de <strong>Betowa</strong>, plataforma del SENA, y participé
-                en la construcción de <strong>Tucan Colombia</strong>, plataforma de transporte, y de aplicaciones del sector
-                salud. Me enfoco en el código limpio, el rendimiento y la escalabilidad, y tengo formación en
-                arquitectura en la nube (AWS), DevOps y contenedores, y uso herramientas de IA para acelerar el desarrollo.
-            </p>
-        </section>
+<h2>Perfil Profesional</h2>
+<p>Ingeniero de Sistemas y Computación con más de 5 años de experiencia en software para salud, transporte, educación y trading. Desarrollador <b>Full Stack y Backend</b> con <b>Java, Spring Boot y Go</b>, <b>microservicios</b>, <b>APIs REST</b> y bases de datos relacionales (PostgreSQL, MySQL, Oracle), con experiencia en documentación de APIs con <b>OpenAPI / Swagger</b> e interfaces web con <b>Angular y React</b>. Desarrollo el backend en Go de <b>Betowa</b> (SENA), en el Módulo de Apoyo Socioeconómico, y participé en <b>Tucan Colombia</b> y en aplicaciones del sector salud. Trabajo con pruebas unitarias y automatizadas, revisiones de código y metodologías ágiles.</p>
 
-        <section>
-            <h2>Experiencia Profesional</h2>
+<h2>Experiencia Profesional</h2>
 
-            <div class="entry">
-                <div class="row">
-                    <span class="org">SENA – Servicio Nacional de Aprendizaje</span>
-                    <span>Colombia</span>
-                </div>
-                <div class="row">
-                    <span class="role">Desarrollador Backend (Contratista) – Plataforma Betowa</span>
-                    <span>Marzo 2026 – Presente</span>
-                </div>
-                <ul>
-                    <li>Desarrollo y mantengo servicios backend en Go (Golang) para Betowa, plataforma tecnológica del SENA,
-                        priorizando rendimiento, concurrencia y escalabilidad.</li>
-                    <li>Diseño e implemento APIs REST e integraciones con bases de datos relacionales, aplicando arquitectura
-                        modular, código limpio y buenas prácticas de seguridad.</li>
-                    <li>Colaboro con equipos multidisciplinarios (frontend, QA y producto) bajo metodologías ágiles,
-                        participando en revisiones de código y decisiones técnicas.</li>
-                </ul>
-            </div>
+<div class="job">
+  <div class="row"><span class="company">SENA – Servicio Nacional de Aprendizaje</span><span class="place">Colombia</span></div>
+  <div class="row"><span class="role">Desarrollador Backend (Contratista) – Plataforma Betowa</span><span class="role">Marzo 2026 – Diciembre 2026</span></div>
+  <ul>
+    <li>Desarrollo servicios backend y <b>APIs REST en Go (Golang)</b> para el <b>Módulo de Apoyo Socioeconómico</b> de Betowa, con arquitectura modular, buenas prácticas de seguridad e integraciones con bases de datos relacionales (incluida Oracle).</li>
+    <li>Implementé el <b>cierre formal de convocatorias</b>, validando condiciones previas, registrando la ejecución presupuestal y bloqueando cambios posteriores.</li>
+    <li>Construí <b>reportes de adjudicación</b> con vista previa y <b>exportación a Excel</b>, el <b>historial de modificaciones</b> de actividades ocasionales y la búsqueda de usuarios del filtro de <b>Auditoría</b> de eventos.</li>
+    <li>Escribo <b>pruebas unitarias y automatizadas</b> y trabajo en <b>squads ágiles</b> con frontend, QA y producto, participando en revisiones de código e integración de cambios.</li>
+  </ul>
+</div>
 
-            <div class="entry">
-                <div class="row">
-                    <span class="org">Sunbelt</span>
-                    <span>Colombia</span>
-                </div>
-                <div class="row">
-                    <span class="role">Desarrollador Full Stack</span>
-                    <span>Junio 2024 – Octubre 2026</span>
-                </div>
-                <ul>
-                    <li>Desarrollé funcionalidades backend y frontend para <strong>Tucan Colombia</strong>, plataforma
-                        digital de transporte, implementando nuevos módulos y mejorando la experiencia de usuario.</li>
-                    <li>Construí y evolucioné módulos de una aplicación del sector salud, garantizando la integridad,
-                        disponibilidad y seguridad de la información.</li>
-                    <li>Implementé APIs REST y lógica de negocio con Java y Spring Boot, con persistencia en PostgreSQL y
-                        MySQL, e interfaces web con Angular y React.</li>
-                    <li>Desplegué y monitoreé las soluciones en la nube y automaticé pruebas, asegurando la calidad y
-                        estabilidad de los servicios en producción.</li>
-                </ul>
-            </div>
+<div class="job">
+  <div class="row"><span class="company">Sunbelt</span><span class="place">Colombia</span></div>
+  <div class="row"><span class="role">Desarrollador Full Stack</span><span class="role">Junio 2024 – Octubre 2026</span></div>
+  <ul>
+    <li>Desarrollé funcionalidades backend y frontend para <b>Tucan Colombia</b>, plataforma digital de transporte, y módulos de una aplicación del <b>sector salud</b>.</li>
+    <li>Implementé <b>APIs REST</b>, <b>microservicios</b> y lógica de negocio con <b>Java y Spring Boot</b>, con persistencia en <b>PostgreSQL y MySQL</b>, trabajando con APIs documentadas con <b>OpenAPI / Swagger</b>.</li>
+    <li>Construí <b>componentes reutilizables de interfaz</b> web con <b>Angular y React</b>, HTML5 y CSS3.</li>
+    <li>Desplegué y monitoreé las soluciones en la nube y automaticé pruebas, asegurando la calidad y estabilidad de los servicios en producción.</li>
+  </ul>
+</div>
 
-            <div class="entry">
-                <div class="row">
-                    <span class="org">Audifarma S.A.</span>
-                    <span>Pereira, Colombia</span>
-                </div>
-                <div class="row">
-                    <span class="role">Ingeniero de Desarrollo de Software</span>
-                    <span>Mayo 2022 – Abril 2024</span>
-                </div>
-                <ul>
-                    <li>Desarrollé soluciones de software para clientes internos y externos del sector salud y lideré
-                        iniciativas técnicas junto a las áreas de negocio, con altos estándares de calidad.</li>
-                    <li>Optimicé motores de procesamiento con lógica compleja en PL/SQL, mejorando los tiempos de
-                        respuesta y la confiabilidad de procesos críticos del negocio.</li>
-                    <li>Construí servicios backend con Java y Spring Boot e integré bases de datos PostgreSQL, MySQL y Oracle.</li>
-                </ul>
-            </div>
+<div class="job">
+  <div class="row"><span class="company">Audifarma S.A.</span><span class="place">Pereira, Colombia</span></div>
+  <div class="row"><span class="role">Ingeniero de Desarrollo de Software</span><span class="role">Mayo 2022 – Abril 2024</span></div>
+  <ul>
+    <li>Desarrollé servicios backend con <b>Java (Java 6 a 8)</b> aplicando <b>arquitectura DAO</b> para el acceso a datos.</li>
+    <li>Integré desde el backend <b>funciones almacenadas y consultas en base de datos</b> (PostgreSQL y MySQL) para procesos del sector salud.</li>
+    <li>Di soporte y evolución a soluciones de software para clientes internos y externos del sector salud, trabajando junto a las áreas de negocio.</li>
+  </ul>
+</div>
 
-            <div class="entry">
-                <div class="row">
-                    <span class="org">URtrading</span>
-                    <span>Colombia</span>
-                </div>
-                <div class="row">
-                    <span class="role">Desarrollador de Software</span>
-                    <span>2021 – 2022</span>
-                </div>
-                <ul>
-                    <li>Desarrollé asesores expertos (EAs) e indicadores personalizados en MQL4 y MQL5 para automatizar
-                        estrategias de trading.</li>
-                    <li>Hice backtesting y optimización de estrategias, y analicé datos on-chain para identificar patrones
-                        de trading emergentes.</li>
-                </ul>
-            </div>
-        </section>
+<div class="job">
+  <div class="row"><span class="company">URtrading</span><span class="place">Colombia</span></div>
+  <div class="row"><span class="role">Desarrollador de Software</span><span class="role">2021 – 2022</span></div>
+  <ul>
+    <li>Desarrollé asesores expertos (EAs) e indicadores personalizados en <b>MQL4 y MQL5</b> para automatizar estrategias de trading.</li>
+    <li>Hice backtesting y optimización de estrategias, y analicé datos on-chain para identificar patrones de trading emergentes.</li>
+  </ul>
+</div>
 
-        <section>
-            <h2>Educación</h2>
-            <div class="row">
-                <span><span class="org">Universidad Tecnológica de Pereira</span> – <span class="role">Ingeniero de
-                        Sistemas y Computación</span></span>
-                <span>Pereira, Colombia | 2021</span>
-            </div>
-            <div class="row">
-                <span><span class="org">Talento Tech</span> – <span class="role">Curso de Arquitectura en la
-                        Nube</span></span>
-                <span>Colombia | 2025</span>
-            </div>
-        </section>
+<h2>Educación</h2>
+<div class="row edu"><span><b>Universidad Tecnológica de Pereira</b> – <i>Ingeniero de Sistemas y Computación</i></span><span>Pereira, Colombia | 2021</span></div>
+<div class="row edu"><span><b>Talento Tech</b> – <i>Curso de Arquitectura en la Nube</i></span><span>Colombia | 2025</span></div>
 
-        <section>
-            <h2>Habilidades Técnicas</h2>
-            <ul class="skills">
-                <li><strong>Lenguajes:</strong> Go (Golang), Java, JavaScript, TypeScript, SQL, PL/SQL, MQL4, MQL5.</li>
-                <li><strong>Backend:</strong> Spring Boot, APIs REST, microservicios, arquitectura modular.</li>
-                <li><strong>Frontend:</strong> Angular, React, HTML5, CSS3.</li>
-                <li><strong>Bases de datos:</strong> PostgreSQL, MySQL, Oracle.</li>
-                <li><strong>Cloud y DevOps:</strong> AWS (EC2), Docker, orquestación de contenedores, CI/CD, Git.</li>
-                <li><strong>Herramientas de IA:</strong> Cursor, GitHub Copilot, ChatGPT, Claude; desarrollo asistido por IA
-                    e ingeniería de prompts.</li>
-                <li><strong>Calidad y metodologías:</strong> Pruebas automatizadas y unitarias, Scrum, metodologías ágiles.
-                    <strong>Otros:</strong> Fundamentos de blockchain y contratos inteligentes.</li>
-            </ul>
-        </section>
+<h2>Habilidades Técnicas</h2>
+<div class="skills">
+  <p><b>Lenguajes:</b> Go (Golang), Java, JavaScript (ES6+), TypeScript, SQL, MQL4, MQL5.</p>
+  <p><b>Backend:</b> Spring Boot, microservicios, APIs REST, OpenAPI / Swagger, arquitectura modular.</p>
+  <p><b>Frontend:</b> JavaScript (ES6+), TypeScript, Angular, React, HTML5, CSS3, desarrollo de componentes web reutilizables.</p>
+  <p><b>Bases de datos:</b> PostgreSQL, MySQL, Oracle (consultas e integración con funciones almacenadas en base de datos).</p>
+  <p><b>Cloud y DevOps:</b> AWS (EC2), Docker, orquestación de contenedores, CI/CD, Git.</p>
+  <p><b>Calidad y metodologías:</b> Pruebas unitarias y automatizadas, revisiones de código, Scrum, squads ágiles.</p>
+  <p><b>Herramientas de IA:</b> Cursor, GitHub Copilot, ChatGPT, Claude (desarrollo asistido por IA).</p>
+</div>
 
-        <section>
-            <h2>Idiomas</h2>
-            <ul class="skills">
-                <li><strong>Español:</strong> Nativo. <strong>Inglés:</strong> Intermedio (lectura técnica y comunicación escrita).</li>
-            </ul>
-        </section>
-    </div>
+<div class="lang"><h2>Idiomas</h2>
+<p><b>Español:</b> Nativo. <b>Inglés:</b> Intermedio (lectura técnica y comunicación escrita).</p></div>
+</div>
 </body>
-
 </html>
